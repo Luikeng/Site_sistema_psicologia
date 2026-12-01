@@ -309,6 +309,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'repasse-clinica',
+    tutorial: 'financeiro/repasse/',
     titulo: 'Repasse por profissional',
     seoTitulo: 'Repasse da clínica para cada psicólogo',
     seoDescricao: 'O sistema calcula o repasse de cada profissional a partir do que a clínica recebeu: desconta a taxa do meio de pagamento e a taxa da clínica e aplica o acordo de cada um.',
