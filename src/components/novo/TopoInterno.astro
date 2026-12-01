@@ -22,6 +22,7 @@ const aqui = (href: string) => (href === atual ? 'page' : undefined);
       <summary>Menu</summary>
       <div class="nav-lista">
         {menu.map(([href, nome]) => <a href={href} aria-current={aqui(href)}>{nome}</a>)}
+        <a href={SITE.ajudaUrl}>Ajuda</a>
         <a href={SITE.appUrl}>Entrar</a>
         <a href={SITE.registerUrl} rel="noopener noreferrer">Criar conta grátis</a>
       </div>

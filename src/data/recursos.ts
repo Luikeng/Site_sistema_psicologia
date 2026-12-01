@@ -14,7 +14,7 @@ export const GRADE: Cartao[] = [
   { icone: 'sino', titulo: 'Lembrete por e-mail', texto: 'Sai 24 horas antes da sessão e pode sair do seu próprio e-mail. Se o paciente marcou pelo link, o lembrete traz o link para cancelar.', link: '/recursos/agendamento-publico' },
   { icone: 'prancheta', titulo: 'Prontuário eletrônico', texto: 'Evolução por sessão, arquivos e foto na ficha. Só quem escreveu edita ou apaga, nem o dono da clínica.', link: '/recursos/prontuario-eletronico' },
   { icone: 'nota', titulo: 'Anamnese digital', texto: 'Você manda um link e o paciente preenche pelo celular, em casa. Se for paciente novo, o cadastro é criado quando ele envia.', link: '/recursos/anamnese-digital' },
-  { icone: 'sorriso', titulo: 'Registro de humor', texto: 'Pelo portal, o paciente registra como está entre uma sessão e outra, e você vê os últimos 14 dias em gráfico.', link: '/recursos/portal-paciente' },
+  { icone: 'sorriso', titulo: 'Registro de humor', texto: 'Pelo portal, o paciente registra como está entre uma sessão e outra, e você acompanha em gráfico na ficha, por 7, 30 ou 90 dias.', link: '/recursos/portal-paciente' },
   { icone: 'recibo', titulo: 'Atestado, declaração e recibo', texto: 'Os modelos já trazem o nome, o CPF, a data e o valor. Você ajusta o texto do seu jeito e salva como modelo.', link: '/recursos/recibo-simples' },
   { icone: 'dinheiro', titulo: 'Financeiro do consultório', texto: 'Mensalidade ou sessão avulsa, crédito do paciente, política de cancelamento e o mês num olhar.' },
   { icone: 'nota', titulo: 'NFS-e nacional', texto: 'Para quem tem CNPJ: a nota sai daqui, no padrão nacional, com o seu certificado digital.', link: '/recursos/nfs-e-psicologia' },
@@ -41,6 +41,7 @@ export type PaginaRecurso = {
   passos: [string, string][];
   perguntas: Pergunta[];
   relacionados: string[];
+  tutorial?: string; // caminho na Central de Ajuda (SITE.ajudaUrl) com o passo a passo e as telas
 };
 
 const p = (q: string): Pergunta => {
@@ -52,6 +53,7 @@ const p = (q: string): Pergunta => {
 export const PAGINAS: PaginaRecurso[] = [
   {
     slug: 'agendamento-publico',
+    tutorial: 'agenda/agendamento-online/',
     titulo: 'Página pública de agendamento',
     seoTitulo: 'Página de agendamento online para psicólogos',
     seoDescricao: 'O paciente marca pelo seu link, escolhe um horário livre e recebe o lembrete por e-mail. A reserva entra direto na agenda ou espera a sua aprovação.',
@@ -80,6 +82,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'agenda-google',
+    tutorial: 'integracoes/google-agenda/',
     titulo: 'Agenda integrada ao Google Agenda',
     seoTitulo: 'Agenda para psicólogos integrada ao Google Agenda',
     seoDescricao: 'A agenda do sistema e a do Google andam juntas, nos dois sentidos. Sessões que se repetem, bloqueios, feriados e a agenda que você já tem importada.',
@@ -108,6 +111,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'prontuario-eletronico',
+    tutorial: 'prontuario/',
     titulo: 'Prontuário eletrônico',
     seoTitulo: 'Prontuário eletrônico para psicólogos',
     seoDescricao: 'Evolução por sessão, anamnese, arquivos e histórico do paciente num lugar só. Só quem escreveu edita, a secretária não lê e, na clínica, você escolhe quem lê o quê.',
@@ -136,6 +140,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'anamnese-digital',
+    tutorial: 'pacientes/anamnese/',
     titulo: 'Anamnese digital',
     seoTitulo: 'Anamnese online para psicólogos',
     seoDescricao: 'Você manda um link e o paciente preenche a anamnese pelo celular, antes da primeira sessão. Paciente novo tem o cadastro criado quando envia.',
@@ -161,6 +166,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'nfs-e-psicologia',
+    tutorial: 'emitir-nota/configurar-a-nfse/',
     titulo: 'NFS-e para psicólogos',
     seoTitulo: 'Emissão de NFS-e para psicólogos',
     seoDescricao: 'Para quem tem CNPJ: a nota fiscal de serviço sai do sistema, no padrão nacional, com o seu certificado digital. Texto editável e PDF por e-mail para o paciente.',
@@ -185,6 +191,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'receita-saude',
+    tutorial: 'emitir-nota/receita-saude/',
     titulo: 'Receita Saúde',
     seoTitulo: 'Receita Saúde para psicólogos: o arquivo do mês pronto',
     seoDescricao: 'Para quem atende como pessoa física: o arquivo do Receita Saúde no layout oficial, com prévia, aviso do que falta corrigir e os recibos do mês num lote só.',
@@ -207,6 +214,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'recibo-simples',
+    tutorial: 'emitir-nota/recibo-simples/',
     titulo: 'Recibo simples',
     seoTitulo: 'Recibo para psicólogos com os dados preenchidos',
     seoDescricao: 'O recibo da sessão com nome, CPF, valor e datas preenchidos, a partir do seu modelo. Para a cidade que ainda não aceita a nota nacional e para o Receita Saúde.',
@@ -229,6 +237,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'portal-paciente',
+    tutorial: 'portal-do-paciente/',
     titulo: 'Portal do paciente',
     seoTitulo: 'Portal do paciente para psicólogos',
     seoDescricao: 'O paciente entra com um código, sem senha, e vê a próxima sessão, os recibos e as notas, preenche a anamnese e registra o humor. O prontuário não aparece no portal.',
@@ -253,6 +262,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'multi-clinica',
+    tutorial: 'seguranca-e-acessos/membros-e-permissoes/',
     titulo: 'Gestão de clínicas',
     seoTitulo: 'Sistema para clínicas de psicologia',
     seoDescricao: 'Agenda da equipe com salas, permissões por pessoa, quem lê o prontuário, quem vê a agenda e o repasse de cada profissional. Até 5 profissionais e 1 secretária.',
@@ -277,6 +287,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'multi-fuso',
+    tutorial: 'clinica/fuso-e-feriados/',
     titulo: 'Atendimento em outro fuso',
     seoTitulo: 'Atendimento online em outro fuso horário',
     seoDescricao: 'Paciente em outro estado ou país? A clínica e cada profissional têm o próprio fuso, e cada um vê a sessão no próprio horário.',
@@ -298,6 +309,7 @@ export const PAGINAS: PaginaRecurso[] = [
   },
   {
     slug: 'repasse-clinica',
+    tutorial: 'financeiro/repasse/',
     titulo: 'Repasse por profissional',
     seoTitulo: 'Repasse da clínica para cada psicólogo',
     seoDescricao: 'O sistema calcula o repasse de cada profissional a partir do que a clínica recebeu: desconta a taxa do meio de pagamento e a taxa da clínica e aplica o acordo de cada um.',

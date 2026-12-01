@@ -78,6 +78,7 @@ const whats = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Olá! Q
               <li class="entra em-fila" style={`--i:${i}`}><span class="r-num" aria-hidden="true">{i + 1}</span><b>{t}</b><span>{s}</span></li>
             ))}
           </ol>
+          {pagina.tutorial && <p class="r-tutorial entra"><a href={SITE.ajudaUrl + pagina.tutorial}>Veja o passo a passo com as telas do sistema →</a></p>}
         </div>
         {Tela2 && <PalcoSolto Tela={Tela2} />}
       </div>

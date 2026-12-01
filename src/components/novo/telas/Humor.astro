@@ -1,5 +1,5 @@
 ---
-// Aba Humor do paciente: os últimos 14 dias em gráfico, como no sistema.
+// Aba Humor do paciente: o gráfico do período (o sistema abre em 30 dias; dá para trocar por 7 ou 90).
 import Lateral from '../Lateral.astro';
 export interface Props { ativa?: boolean }
 const { ativa = false } = Astro.props;
@@ -15,8 +15,8 @@ const caminho = pontos.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.t
     <div class="pac-cab"><span class="avatar verde">AS</span><b>Ana S.</b></div>
     <div class="ui-abas esconde-celular"><span>Dados do Paciente</span><span>Prontuário</span><span>Anamnese</span><span class="ativa">Humor</span><span>Financeiro</span></div>
     <div class="cartao" style="padding:14px 16px">
-      <div style="display:flex;justify-content:space-between;align-items:baseline"><b class="ui-titulo">Humor</b><span class="ui-rot">Últimos 14 dias</span></div>
-      <svg class="grafico" data-r="grafico" viewBox={`0 0 ${w} ${h}`} role="img" aria-label="Gráfico de humor dos últimos 14 dias">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><b class="ui-titulo">Humor</b><span class="ui-rot">Últimos 30 dias</span></div>
+      <svg class="grafico" data-r="grafico" viewBox={`0 0 ${w} ${h}`} role="img" aria-label="Gráfico de humor dos últimos 30 dias">
         {[1, 2, 3, 4, 5].map((v) => {
           const y = h - py - ((v - 1) * (h - 2 * py)) / 4;
           return <line class="guia" x1={px} x2={w - px} y1={y} y2={y} />;
