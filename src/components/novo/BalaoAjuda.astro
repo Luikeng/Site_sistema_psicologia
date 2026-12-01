@@ -1,5 +1,5 @@
 ---
-// Balão flutuante (pedido em 23/10/2026): abre as duas saídas, testar ou falar com o
+// Balão flutuante (pedido em 23/10/2026): abre as saídas, testar, ver os tutoriais (01/12/2026) ou falar com o
 // suporte, e um atalho para quem já é cliente. Sem script já funciona (<details>); com
 // script, fecha ao tocar fora ou com Esc.
 import { SITE } from '../../data/site.ts';
@@ -14,6 +14,7 @@ const whats = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! T
   <div class="balao-painel">
     <p class="balao-titulo">Como a gente pode ajudar?</p>
     <a class="balao-acao principal" href={SITE.registerUrl} rel="noopener noreferrer" data-cta="balao-teste"><b>Testar grátis por 30 dias</b><span>Sem cartão de crédito</span></a>
+    <a class="balao-acao" href={SITE.ajudaUrl}><b>Ver os tutoriais</b><span>O passo a passo de cada tela, com prints</span></a>
     <a class="balao-acao" href={whats} target="_blank" rel="noopener"><b>Falar com o suporte</b><span>WhatsApp, de segunda a sexta, das 9h às 18h</span></a>
     <a class="balao-cliente" href={SITE.appUrl}>Já é cliente? Entrar</a>
   </div>

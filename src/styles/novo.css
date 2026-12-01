@@ -1028,6 +1028,10 @@ body:has(.r-topo) .cap-palco { top: 88px; height: calc(100svh - 108px); }
 .r-num { width: 40px; height: 40px; border-radius: 50%; background: var(--azul); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 18px; margin-bottom: 8px; }
 .r-passos b { font-size: 19px; }
 .r-passos li > span:last-child { font-size: 16px; line-height: 1.55; color: var(--ink-2); }
+/* link para o tutorial do mesmo assunto na Central de Ajuda (01/12/2026) */
+.r-tutorial { margin: 28px 0 0; font-size: 17px; font-weight: 600; }
+.r-tutorial a { color: var(--azul); text-decoration: underline; text-underline-offset: 3px; }
+.r-tutorial a:hover { color: var(--azul-escuro); }
 @media (max-width: 1100px) {
   .r-hero-recurso { padding: 40px 0 64px; }
   .r-passos { grid-template-columns: 1fr; gap: 22px; }
