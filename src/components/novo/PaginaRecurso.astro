@@ -47,7 +47,7 @@ const whats = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Olá! Q
           <p class="r-sub">{pagina.intro}</p>
           <div class="r-botoes">
             <a class="botao r-grande" href={SITE.registerUrl} rel="noopener noreferrer" data-cta="recurso-primary">Começar teste grátis</a>
-            <a class="r-botao-claro" href={whats} target="_blank" rel="noopener">Falar com a gente</a>
+            <a class="r-botao-claro" href={whats} target="_blank" rel="noopener">Fale conosco</a>
           </div>
           <a class="r-voltar" href="/recursos">Ver todos os recursos</a>
         </div>
@@ -84,7 +84,7 @@ const whats = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Olá! Q
       </div>
     </section>
 
-    {pagina.perguntas.length > 0 && <Perguntas titulo="Perguntas que a gente recebe" itens={pagina.perguntas} anima />}
+    {pagina.perguntas.length > 0 && <Perguntas titulo="Perguntas frequentes" itens={pagina.perguntas} anima />}
 
     <section class="r-secao" aria-labelledby="t-veja">
       <div class="r-miolo">

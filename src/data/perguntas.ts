@@ -25,7 +25,7 @@ export const PERGUNTAS: Pergunta[] = [
   },
   {
     q: 'Já uso outro sistema. Consigo trazer meus dados?',
-    a: 'Sim. Se você vem do Psicomanager, pacientes, sessões e prontuários entram pelas planilhas exportadas, sem duplicar e com opção de desfazer. A agenda do Google também pode ser importada. Para outros casos, fale com a gente.',
+    a: 'Sim. Se você vem do Psicomanager, pacientes, sessões e prontuários entram pelas planilhas exportadas, sem duplicar e com opção de desfazer. A agenda do Google também pode ser importada. Para outros casos, fale com o nosso suporte.',
   },
   {
     q: 'Pago a mais por profissional na clínica?',
@@ -33,7 +33,7 @@ export const PERGUNTAS: Pergunta[] = [
   },
   {
     q: 'Quem da equipe vê o prontuário?',
-    a: 'Na clínica, você escolhe: cada profissional lê só o que escreveu, o dos pacientes que atende ou tudo, e dá para mudar paciente por paciente. A secretária não lê prontuário, e só quem escreveu uma evolução pode editá-la ou apagá-la, nem o dono da clínica.',
+    a: 'Na clínica, você escolhe: cada profissional lê só o que escreveu, o dos pacientes que atende ou tudo, e é possível ajustar paciente por paciente. A secretária não lê prontuário, e só quem escreveu uma evolução pode editá-la ou apagá-la, nem o titular da clínica.',
   },
   {
     q: 'Os dados ficam no Brasil?',

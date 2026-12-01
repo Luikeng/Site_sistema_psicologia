@@ -16,13 +16,13 @@ import { SITE } from '../data/site.ts';
 
 const title = 'Sobre o Sistema Psicologia';
 const description =
-  'Por que o Sistema Psicologia existe, como a gente decide o que entra no sistema e o que a gente promete para quem usa.';
+  'Por que o Sistema Psicologia existe, como decidimos o que entra no sistema e o que prometemos para quem usa.';
 
 const promessas = [
   ['30 dias para testar, sem cartão.', 'Você usa com a sua agenda de verdade antes de decidir.'],
   ['Cancelamento com regra clara.', 'O mensal se cancela pelo painel quando quiser, sem multa. Em até 7 dias depois da primeira cobrança, o reembolso é integral. As regras do anual estão nos Termos de Uso.'],
   ['Gente no suporte.', 'Quem responde no WhatsApp e no e-mail é gente, em português.'],
-  ['Os dados dos seus pacientes não estão à venda.', 'A gente não vende, não aluga e não compartilha nada para publicidade.'],
+  ['Os dados dos seus pacientes não estão à venda.', 'Não vendemos, não alugamos e não compartilhamos nada para publicidade.'],
 ];
 ---
 <LayoutNovo title={title} description={description}>
@@ -30,7 +30,7 @@ const promessas = [
   <header class="cabeca-i">
     <div class="cabeca-grade">
       <div>
-        <h1>A gente cuida do que não é clínica</h1>
+        <h1>Nós cuidamos do que não é clínica</h1>
         <p class="frase-i">O Sistema Psicologia junta agenda, prontuário, cobrança e parte fiscal num lugar só, para o seu tempo ficar com o paciente.</p>
         <div class="botoes-i">
           <a class="botao" href={SITE.registerUrl} rel="noopener noreferrer">Criar conta grátis</a>
@@ -56,7 +56,7 @@ const promessas = [
     <section class="banda escuro" aria-labelledby="t-decide">
       <div class="banda-grade palco-esquerda">
         <div>
-          <h2 id="t-decide" class="entra">Como a gente decide o que entra</h2>
+          <h2 id="t-decide" class="entra">Como decidimos o que entra</h2>
           <p class="texto-i entra d1">Cada parte do sistema começou numa dificuldade de consultório: a reserva combinada por mensagem, o recibo refeito à mão, a nota fiscal digitada no site da prefeitura. Se uma função não ajuda a rotina de quem atende, ela não entra.</p>
           <p class="texto-i entra d2">Por isso o sistema tem coisas pensadas para a psicologia: sigilo do prontuário entre profissionais da mesma clínica, sessões de casal, família e grupo, política de cancelamento que sugere e deixa a decisão com você, e um portal em que o paciente entra com um código, sem senha para esquecer.</p>
         </div>
@@ -77,7 +77,7 @@ const promessas = [
 
     <section class="banda escuro" aria-labelledby="t-promete">
       <div class="banda-miolo">
-        <h2 id="t-promete" class="entra">O que a gente promete</h2>
+        <h2 id="t-promete" class="entra">O que prometemos</h2>
         <ul class="regras">
           {promessas.map(([t, s], i) => <li class="entra em-fila" style={`--i:${i}`}><b>{t}</b><span>{s}</span></li>)}
         </ul>

@@ -4,7 +4,7 @@
 import { PERGUNTAS, type Pergunta } from '../../data/perguntas.ts';
 import { SITE } from '../../data/site.ts';
 export interface Props { titulo?: string; itens?: Pergunta[]; anima?: boolean }
-const { titulo = 'Perguntas que a gente recebe', itens = PERGUNTAS, anima = false } = Astro.props;
+const { titulo = 'Perguntas frequentes', itens = PERGUNTAS, anima = false } = Astro.props;
 const whats = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Olá! Tenho uma dúvida sobre o Sistema Psicologia.')}`;
 ---
 <section class="perguntas" id="perguntas" aria-labelledby="t-perguntas">
