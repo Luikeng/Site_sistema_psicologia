@@ -1,5 +1,5 @@
 ---
-// Contato (visual novo, out/2026). WhatsApp (51) 99274-9130 e, por enquanto, um e-mail
+// Contato (visual novo, out/2026). WhatsApp (51) 3520-0823 e, por enquanto, um e-mail
 // só, o contato@, também para pedidos de titulares pela LGPD (decisão dele em 23/10/2026:
 // o dpo@ não existe). O horário é o que a página de Suporte do próprio sistema informa.
 import LayoutNovo from '../layouts/LayoutNovo.astro';
@@ -7,14 +7,14 @@ import TopoFixo from '../components/rascunho/TopoFixo.astro';
 import Comecar from '../components/novo/Comecar.astro';
 import Perguntas from '../components/novo/Perguntas.astro';
 import Rodape from '../components/novo/Rodape.astro';
-import { SITE } from '../data/site.ts';
+import { SITE, telefoneFormatado } from '../data/site.ts';
 
 const title = 'Contato';
 const description =
   'Fale com o Sistema Psicologia pelo WhatsApp ou por e-mail: dúvidas de plano, suporte, parcerias e privacidade (LGPD).';
 
 const n = SITE.whatsapp;
-const telefone = `+${n.slice(0, 2)} (${n.slice(2, 4)}) ${n.slice(4, 9)}-${n.slice(9)}`;
+const telefone = telefoneFormatado(n, true);
 const zap = (texto: string) => `https://wa.me/${n}?text=${encodeURIComponent(texto)}`;
 
 const canais = [

@@ -1,11 +1,11 @@
 ---
 // Rodapé com a mesma organização do site atual (marca + Recursos + Empresa + Legal),
 // usando a logo oficial (public/brand/logo-horizontal.svg).
-import { SITE, RECURSOS_LINKS } from '../../data/site.ts';
+import { SITE, RECURSOS_LINKS, telefoneFormatado } from '../../data/site.ts';
 import Logo from './Logo.astro';
 const ano = new Date().getFullYear();
 const n = SITE.whatsapp;
-const telefone = `(${n.slice(2, 4)}) ${n.slice(4, 9)}-${n.slice(9)}`;
+const telefone = telefoneFormatado(n);
 ---
 <footer class="rodape">
   <div class="rodape-grade">
