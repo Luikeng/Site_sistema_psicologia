@@ -1,0 +1,35 @@
+# Sistema Psicologia
+
+> Sistema de gestão para psicólogos e clínicas de psicologia no Brasil: agenda integrada ao Google Agenda, página pública de agendamento, prontuário eletrônico, financeiro, nota fiscal (NFS-e no padrão nacional), arquivo do Receita Saúde e portal do paciente. Planos: Individual por R$ 39 por mês e Clínica por R$ 150 por mês, com 30 dias grátis sem cartão.
+
+O Sistema Psicologia é feito para o consultório de um psicólogo (plano Individual) e para clínicas com até 5 profissionais e 1 secretária (plano Clínica). Clínicas com mais de 5 profissionais têm plano sob medida. O banco de dados fica em São Paulo, nos termos da LGPD.
+
+## O que o sistema faz
+
+- Agenda com reservas pelo link do profissional; a página pode ficar dentro do site dele, e o lembrete sai por e-mail 24 horas antes.
+- Google Agenda nos dois sentidos: o que entra num lado aparece no outro.
+- Prontuário: evolução por sessão, anamnese por link, registro de humor, arquivos, e atendimento de casal, família e grupo.
+- Documentos: atestado, declaração e recibo a partir dos modelos do profissional.
+- Financeiro: mensalidade ou sessão avulsa, crédito do paciente e política de cancelamento.
+- Nota fiscal: NFS-e no padrão nacional para quem tem CNPJ, com o certificado digital do profissional. Para pessoa física, o arquivo do Receita Saúde.
+- Portal do paciente, com o que o profissional liberar para cada um.
+- Na clínica: agenda da equipe com salas e aviso de conflito, repasse de cada profissional e escolha de quem lê o prontuário.
+- Importação da planilha do Psicomanager e da agenda do Google.
+
+## Páginas principais
+
+- [Recursos](https://sistemapsicologia.com.br/recursos): tudo o que o sistema faz, por assunto.
+- [Preços](https://sistemapsicologia.com.br/precos): planos Individual e Clínica, mensal e anual.
+- [Segurança](https://sistemapsicologia.com.br/seguranca): como os dados são guardados e quem acessa.
+- [Página pública de agendamento](https://sistemapsicologia.com.br/recursos/agendamento-publico)
+- [Prontuário eletrônico](https://sistemapsicologia.com.br/recursos/prontuario-eletronico)
+- [NFS-e para psicólogos](https://sistemapsicologia.com.br/recursos/nfs-e-psicologia)
+- [Receita Saúde](https://sistemapsicologia.com.br/recursos/receita-saude)
+- [Central de Ajuda](https://ajuda.sistemapsicologia.com.br/): passo a passo de cada tela do sistema.
+
+## Contato
+
+- Criar conta (30 dias grátis, sem cartão): https://sistema.sistemapsicologia.com.br/register
+- E-mail: contato@sistemapsicologia.com.br
+- WhatsApp: (51) 3520-0823
+- [Contato](https://sistemapsicologia.com.br/contato)
