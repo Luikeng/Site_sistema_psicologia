@@ -28,6 +28,8 @@ const productLd = PLANS.map((plan) => ({
   '@type': 'Product',
   name: `Sistema Psicologia · Plano ${plan.name}`,
   description: plan.tagline,
+  // O Google exige "image" no produto (aviso do Search Console de 09/12/2026); PNG, porque SVG não vale ali.
+  image: 'https://sistemapsicologia.com.br/og-default.png',
   brand: { '@type': 'Brand', name: SITE.name },
   offers: {
     '@type': 'Offer',
